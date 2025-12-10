@@ -1,0 +1,174 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# DevContainer
+.devcontainer/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Data & Models (tracked by DVC)
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/pretrained/**
+models/checkpoints/**
+models/final/**
+!models/pretrained/.gitkeep
+!models/checkpoints/.gitkeep
+!models/final/.gitkeep
+
+# DVC
+.dvc/cache/
+.dvc/tmp/
+.dvc/plots/
+
+# Results & Outputs
+results/experiments/**
+results/metrics/**
+results/visualizations/**
+results/reports/**
+!results/experiments/.gitkeep
+!results/metrics/.gitkeep
+!results/visualizations/.gitkeep
+!results/reports/.gitkeep
+
+# Logs
+logs/**
+*.log
+!logs/.gitkeep
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Testing
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.hypothesis/
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Type checking
+.pytype/
+.pyre/
+
+# Documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+site/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Secrets & Credentials
+.env
+.env.local
+.env.*.local
+secrets/
+credentials/
+*.pem
+*.key
+*.secret
+
+# Large files
+*.bin
+*.h5
+*.pb
+*.ckpt
+*.safetensors
+*.onnx
+*.mar
+
+# Hugging Face Cache (optional - uncomment if you want to track)
+# .cache/
+# ~/.cache/huggingface/
+
+# Experiment artifacts
+wandb/
+aim/
+
+# Backup files
+*.backup
+backup/
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
